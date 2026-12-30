@@ -1920,9 +1920,9 @@ export const generatePost = async (
         // 1. GENERATE SOCIAL MEDIA CONTENT
         // =====================================================
 
-        console.log(
-            "Generating social media content..."
-        );
+        // console.log(
+        //     "Generating social media content..."
+        // );
 
         const textResponse =
             await client.chat.completions.create({
@@ -2004,9 +2004,9 @@ Return only JSON.
             imagePrompt = prompt;
         }
 
-        console.log(
-            "Generated content successfully."
-        );
+        // console.log(
+        //     "Generated content successfully."
+        // );
 
         console.log(
             "Image prompt:",
@@ -2047,9 +2047,9 @@ Return only JSON.
                     );
                 }
 
-                console.log(
-                    "Starting Cloudflare image generation..."
-                );
+                // console.log(
+                //     "Starting Cloudflare image generation..."
+                // ); 
 
                 console.log(
                     "Image prompt:",
@@ -2163,11 +2163,11 @@ Return only JSON.
                     "Cloudflare image generated successfully."
                 );
 
-                console.log(
-                    "Image size:",
-                    imageBuffer.length,
-                    "bytes"
-                );
+                // console.log(
+                //     "Image size:",
+                //     imageBuffer.length,
+                //     "bytes"
+                // );
 
                 // =================================================
                 // 5. UPLOAD IMAGE TO CLOUDINARY
